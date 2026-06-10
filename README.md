@@ -11,9 +11,15 @@ AeroRoll is a beautifully designed, highly interactive **3D Dice Roller** web ap
 *   **Live Roll History:** A vertical history log tracking chronological roll values, individual die numbers, and cumulative sum values.
 *   **Distribution Statistics:** Dynamic session statistics detailing total roll count, run-time averages, and percentage distribution bar charts for each face (1-6).
 *   **Multiple Themes:**
-    *   **Midnight Neon (Default):** A cyberpunk aesthetic with hot pink/cyan neon glow parameters set over dark glassmorphism backdrops.
-    *   **Obsidian Gold:** A luxurious dark carbon interface highlighting refined gold borders and pips.
-    *   **Retro Arcade:** An 8-bit styling package with high-contrast lime borders, pixel font interfaces, and scanline shaders.
+    *   **Midnight Neon (Default):** Cyberpunk layout with hot pink/cyan neon glows over dark glassmorphism backdrops.
+    *   **Obsidian Gold:** Sleek luxury black and carbon layout with gold accents and polished gold pips.
+    *   **Retro Arcade:** Pixelated 8-bit styling with high-contrast lime green borders and retro arcade text.
+    *   **Cyber Mint:** High-tech mint-green and electric lime styling over deep forest slate backgrounds.
+    *   **Arctic Ice:** Crisp glacier-blue and white frosted theme with cold ice glow.
+    *   **Solar Flare:** Volcanic magma layout with bright blazing orange/yellow solar fire.
+    *   **Crimson Rose:** Deep ruby red rose theme with soft pink accents.
+    *   **Deep Ocean:** Dark indigo marine theme with sapphire blue and emerald green highlights.
+    *   **Amethyst Purple:** Royal velvet purple theme with bright amethyst glowing accents.
 *   **Persistent State:** LocalStorage implementation automatically preserves your history, distribution counts, audio preferences, and theme choices across browser sessions.
 *   **Accessibility & Controls:** Roll dice by clicking the main button, clicking the dice directly, or pressing the `Spacebar` or `R` key on your keyboard. Fully responsive layout scales seamlessly from mobile screens to 4K displays.
 

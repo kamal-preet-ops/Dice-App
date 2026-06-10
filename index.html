@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AeroRoll - Premium 3D Dice Roller</title>
+  <meta name="description" content="A beautifully designed, premium 3D dice roller featuring dark mode glassmorphism, dynamic animations, customization themes, audio synthesis, and real-time statistics.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-neon">
+  <div class="glow-bg"></div>
+  
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <circle cx="15.5" cy="15.5" r="1.5"></circle>
+          </svg>
+        </div>
+        <h1>AeroRoll</h1>
+      </div>
+      
+      <div class="controls-row">
+        <!-- Dice Count Switcher -->
+        <div class="control-group">
+          <span class="control-label">Dice Count</span>
+          <div class="segmented-control" id="dice-count-control">
+            <button class="active" data-count="1">1 Die</button>
+            <button data-count="2">2 Dice</button>
+          </div>
+        </div>
+        
+        <!-- Theme Selector -->
+        <div class="control-group">
+          <span class="control-label">Style</span>
+          <div class="segmented-control" id="theme-control">
+            <button class="active" data-theme="neon" title="Midnight Neon">Neon</button>
+            <button data-theme="gold" title="Obsidian Gold">Gold</button>
+            <button data-theme="retro" title="Retro Arcade">Retro</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Layout -->
+    <main class="main-layout">
+      <!-- Arena: Contains the 3D Dice -->
+      <section class="arena-section card" id="arena-card">
+        <div class="dice-wrapper" id="dice-container">
+          <!-- Dice 1 -->
+          <div class="dice-box" id="dice-box-1">
+            <div class="dice-3d" id="dice-1" aria-label="Dice 1">
+              <!-- Front (1) -->
+              <div class="face front" data-value="1">
+                <span class="pip center"></span>
+              </div>
+              <!-- Back (6) -->
+              <div class="face back" data-value="6">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip center-left"></span>
+                <span class="pip center-right"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Right (3) -->
+              <div class="face right" data-value="3">
+                <span class="pip top-left"></span>
+                <span class="pip center"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Left (4) -->
+              <div class="face left" data-value="4">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Top (2) -->
+              <div class="face top" data-value="2">
+                <span class="pip top-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Bottom (5) -->
+              <div class="face bottom" data-value="5">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip center"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dice 2 (hidden by default) -->
+          <div class="dice-box hidden" id="dice-box-2">
+            <div class="dice-3d" id="dice-2" aria-label="Dice 2">
+              <!-- Front (1) -->
+              <div class="face front" data-value="1">
+                <span class="pip center"></span>
+              </div>
+              <!-- Back (6) -->
+              <div class="face back" data-value="6">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip center-left"></span>
+                <span class="pip center-right"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Right (3) -->
+              <div class="face right" data-value="3">
+                <span class="pip top-left"></span>
+                <span class="pip center"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Left (4) -->
+              <div class="face left" data-value="4">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Top (2) -->
+              <div class="face top" data-value="2">
+                <span class="pip top-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+              <!-- Bottom (5) -->
+              <div class="face bottom" data-value="5">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip center"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Roll Result Readout -->
+        <div class="result-container">
+          <div class="result-number" id="result-text">-</div>
+          <div class="result-subtext" id="result-subtext">Click Roll or Press Spacebar</div>
+        </div>
+
+        <!-- Action Controls -->
+        <div class="action-row">
+          <button id="sound-btn" class="icon-button" title="Mute/Unmute Sounds" aria-label="Toggle Sound">
+            <svg class="icon-unmuted" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            </svg>
+            <svg class="icon-muted hidden" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <line x1="23" y1="9" x2="17" y2="15"></line>
+              <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+          </button>
+          
+          <button id="roll-btn" class="primary-button">
+            <span class="btn-shine"></span>
+            <span class="btn-text">Roll Dice</span>
+          </button>
+
+          <button id="stats-reset-btn" class="icon-button" title="Reset All Data" aria-label="Reset Statistics and History">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+              <polyline points="16 3 21 8 16 13"></polyline>
+              <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+              <polyline points="8 21 3 16 8 11"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="shortcut-badge">
+          <kbd>Space</kbd> or <kbd>R</kbd> to roll
+        </div>
+      </section>
+
+      <!-- Sidebar: Stats and History -->
+      <aside class="sidebar-layout">
+        <!-- Statistics Dashboard -->
+        <section class="stats-section card">
+          <h3>Distribution</h3>
+          <div class="stats-container" id="stats-container">
+            <!-- Row for 1 -->
+            <div class="stats-row" data-val="1">
+              <span class="stats-face">1</span>
+              <div class="stats-bar-outer">
+                <div class="stats-bar-inner" style="width: 0%;"></div>
+              </div>
+              <span class="stats-count" id="count-1">0</span>
+              <span class="stats-percent" id="percent-1">0%</span>
+            </div>
+            <!-- Row for 2 -->
+            <div class="stats-row" data-val="2">
+              <span class="stats-face">2</span>
+              <div class="stats-bar-outer">
+                <div class="stats-bar-inner" style="width: 0%;"></div>
+              </div>
+              <span class="stats-count" id="count-2">0</span>
+              <span class="stats-percent" id="percent-2">0%</span>
+            </div>
+            <!-- Row for 3 -->
+            <div class="stats-row" data-val="3">
+              <span class="stats-face">3</span>
+              <div class="stats-bar-outer">
+                <div class="stats-bar-inner" style="width: 0%;"></div>
+              </div>
+              <span class="stats-count" id="count-3">0</span>
+              <span class="stats-percent" id="percent-3">0%</span>
+            </div>
+            <!-- Row for 4 -->
+            <div class="stats-row" data-val="4">
+              <span class="stats-face">4</span>
+              <div class="stats-bar-outer">
+                <div class="stats-bar-inner" style="width: 0%;"></div>
+              </div>
+              <span class="stats-count" id="count-4">0</span>
+              <span class="stats-percent" id="percent-4">0%</span>
+            </div>
+            <!-- Row for 5 -->
+            <div class="stats-row" data-val="5">
+              <span class="stats-face">5</span>
+              <div class="stats-bar-outer">
+                <div class="stats-bar-inner" style="width: 0%;"></div>
+              </div>
+              <span class="stats-count" id="count-5">0</span>
+              <span class="stats-percent" id="percent-5">0%</span>
+            </div>
+            <!-- Row for 6 -->
+            <div class="stats-row" data-val="6">
+              <span class="stats-face">6</span>
+              <div class="stats-bar-outer">
+                <div class="stats-bar-inner" style="width: 0%;"></div>
+              </div>
+              <span class="stats-count" id="count-6">0</span>
+              <span class="stats-percent" id="percent-6">0%</span>
+            </div>
+          </div>
+          
+          <div class="stats-summary">
+            <div>Total Rolls: <span id="total-rolls-val">0</span></div>
+            <div>Average Roll: <span id="avg-roll-val">0.0</span></div>
+          </div>
+        </section>
+
+        <!-- Roll History Sidebar -->
+        <section class="history-section card">
+          <div class="history-header">
+            <h3>History</h3>
+            <button id="clear-history-btn" class="text-button">Clear</button>
+          </div>
+          <div class="history-list" id="history-list">
+            <div class="history-empty" id="history-empty">No rolls yet</div>
+          </div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    <p>AeroRoll Dice Roller &bull; Crafted with absolute detail</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

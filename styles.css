@@ -159,6 +159,78 @@
   --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.05);
 }
 
+/* Crimson Rose Theme */
+.theme-rose {
+  --bg-gradient-start: #080204;
+  --bg-gradient-end: #1f0a0e;
+  --panel-bg: rgba(31, 10, 14, 0.7);
+  --panel-border: rgba(255, 0, 85, 0.15);
+  --panel-border-hover: rgba(255, 0, 85, 0.4);
+  --text-primary: #fff0f2;
+  --text-secondary: #dca5ab;
+  --primary-color: #ff0055;
+  --primary-glow: rgba(255, 0, 85, 0.5);
+  --secondary-color: #ff80df;
+  --secondary-glow: rgba(255, 128, 223, 0.3);
+  --dice-bg: rgba(35, 10, 15, 0.9);
+  --dice-border: #ff0055;
+  --dice-inner-shadow: rgba(255, 0, 85, 0.3);
+  --pip-color: #ff80df;
+  --pip-glow: 0 0 6px #ff80df;
+  --btn-bg: linear-gradient(135deg, #ff0055, #cc0044);
+  --btn-text: #ffffff;
+  --accent-soft: rgba(255, 0, 85, 0.1);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+}
+
+/* Deep Ocean Theme */
+.theme-ocean {
+  --bg-gradient-start: #01070d;
+  --bg-gradient-end: #051b2e;
+  --panel-bg: rgba(5, 27, 46, 0.7);
+  --panel-border: rgba(0, 128, 255, 0.18);
+  --panel-border-hover: rgba(0, 229, 255, 0.4);
+  --text-primary: #e3f2fd;
+  --text-secondary: #8fb1cc;
+  --primary-color: #0055ff;
+  --primary-glow: rgba(0, 85, 255, 0.5);
+  --secondary-color: #00e5ff;
+  --secondary-glow: rgba(0, 229, 255, 0.4);
+  --dice-bg: rgba(2, 18, 33, 0.9);
+  --dice-border: #0055ff;
+  --dice-inner-shadow: rgba(0, 229, 255, 0.3);
+  --pip-color: #00e5ff;
+  --pip-glow: 0 0 7px #00e5ff;
+  --btn-bg: linear-gradient(135deg, #0055ff, #003cc2);
+  --btn-text: #ffffff;
+  --accent-soft: rgba(0, 85, 255, 0.1);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.04);
+}
+
+/* Amethyst Purple Theme */
+.theme-purple {
+  --bg-gradient-start: #090312;
+  --bg-gradient-end: #16082c;
+  --panel-bg: rgba(22, 8, 44, 0.7);
+  --panel-border: rgba(181, 92, 255, 0.15);
+  --panel-border-hover: rgba(181, 92, 255, 0.4);
+  --text-primary: #f5ebff;
+  --text-secondary: #c2abd9;
+  --primary-color: #b55cff;
+  --primary-glow: rgba(181, 92, 255, 0.5);
+  --secondary-color: #df80ff;
+  --secondary-glow: rgba(223, 128, 255, 0.3);
+  --dice-bg: rgba(16, 5, 33, 0.9);
+  --dice-border: #b55cff;
+  --dice-inner-shadow: rgba(181, 92, 255, 0.3);
+  --pip-color: #df80ff;
+  --pip-glow: 0 0 6px #df80ff;
+  --btn-bg: linear-gradient(135deg, #b55cff, #8a2be2);
+  --btn-text: #ffffff;
+  --accent-soft: rgba(181, 92, 255, 0.1);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.04);
+}
+
 /* --- Core Reset & Layout --- */
 * {
   margin: 0;

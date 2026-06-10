@@ -87,6 +87,78 @@
   --card-shadow: 10px 10px 0px rgba(0, 0, 0, 0.8);
 }
 
+/* Cyber Mint Theme */
+.theme-mint {
+  --bg-gradient-start: #020b08;
+  --bg-gradient-end: #051b14;
+  --panel-bg: rgba(5, 27, 20, 0.7);
+  --panel-border: rgba(0, 255, 204, 0.15);
+  --panel-border-hover: rgba(0, 255, 204, 0.35);
+  --text-primary: #e0f7f4;
+  --text-secondary: #8dbfae;
+  --primary-color: #00ffcc;
+  --primary-glow: rgba(0, 255, 204, 0.5);
+  --secondary-color: #39ff14;
+  --secondary-glow: rgba(57, 255, 20, 0.3);
+  --dice-bg: rgba(4, 20, 15, 0.9);
+  --dice-border: #00ffcc;
+  --dice-inner-shadow: rgba(0, 255, 204, 0.3);
+  --pip-color: #00ffcc;
+  --pip-glow: 0 0 6px #00ffcc;
+  --btn-bg: linear-gradient(135deg, #00ffcc, #009977);
+  --btn-text: #031713;
+  --accent-soft: rgba(0, 255, 204, 0.1);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.04);
+}
+
+/* Arctic Ice Theme */
+.theme-frost {
+  --bg-gradient-start: #0b101d;
+  --bg-gradient-end: #151e33;
+  --panel-bg: rgba(235, 245, 255, 0.08);
+  --panel-border: rgba(130, 200, 255, 0.18);
+  --panel-border-hover: rgba(130, 200, 255, 0.4);
+  --text-primary: #f0f8ff;
+  --text-secondary: #9bb2c9;
+  --primary-color: #00d2ff;
+  --primary-glow: rgba(0, 210, 255, 0.5);
+  --secondary-color: #ffffff;
+  --secondary-glow: rgba(255, 255, 255, 0.3);
+  --dice-bg: rgba(15, 25, 45, 0.8);
+  --dice-border: #00d2ff;
+  --dice-inner-shadow: rgba(0, 210, 255, 0.35);
+  --pip-color: #00d2ff;
+  --pip-glow: 0 0 7px #00d2ff;
+  --btn-bg: linear-gradient(135deg, #00d2ff, #0077ff);
+  --btn-text: #ffffff;
+  --accent-soft: rgba(0, 210, 255, 0.1);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Solar Flare Theme */
+.theme-solar {
+  --bg-gradient-start: #0e0605;
+  --bg-gradient-end: #240f0c;
+  --panel-bg: rgba(36, 15, 12, 0.7);
+  --panel-border: rgba(255, 85, 0, 0.18);
+  --panel-border-hover: rgba(255, 170, 0, 0.4);
+  --text-primary: #fff3f0;
+  --text-secondary: #d4b0a7;
+  --primary-color: #ff5500;
+  --primary-glow: rgba(255, 85, 0, 0.6);
+  --secondary-color: #ffaa00;
+  --secondary-glow: rgba(255, 170, 0, 0.4);
+  --dice-bg: rgba(25, 10, 8, 0.9);
+  --dice-border: #ff5500;
+  --dice-inner-shadow: rgba(255, 170, 0, 0.35);
+  --pip-color: #ffaa00;
+  --pip-glow: 0 0 6px #ffaa00;
+  --btn-bg: linear-gradient(135deg, #ff5500, #b33c00);
+  --btn-text: #ffffff;
+  --accent-soft: rgba(255, 85, 0, 0.1);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+}
+
 /* --- Core Reset & Layout --- */
 * {
   margin: 0;

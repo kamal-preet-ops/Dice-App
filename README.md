@@ -80,3 +80,4 @@ You can add custom color palettes by defining a new class structure in `styles.c
 }
 ```
 Then insert a button targeting this theme in the `#theme-control` container inside `index.html`. The dynamic JS selectors will configure the rest automatically!
+qsqsqs
